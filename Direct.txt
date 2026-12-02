@@ -99,6 +99,8 @@ DOMAIN-SUFFIX,ahcdn.com
 DOMAIN-SUFFIX,high1-playback.com
 #xHamster
 DOMAIN-SUFFIX,video-cf.xhcdn.com
+#Avple
+DOMAIN-SUFFIX,cdnedge.live
 #########網站視頻
 
 #Mega
