@@ -18,6 +18,8 @@ domain:ibytedapm.com
 domain:zijieapi.com
 domain:bytedance.com
 domain:yhgfb-cn-static.com
+domain:byteimg.com
+domain:bytetcc.com
 domain:gstatic.com
 domain:googleapis.com
 domain:i.pki.goog
