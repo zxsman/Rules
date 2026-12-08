@@ -13,6 +13,11 @@ domain:duolingo.cn
 domain:apps.apple.com
 domain:itunes.apple.com
 domain:push.apple.com
+domain:doubao.com
+domain:ibytedapm.com
+domain:zijieapi.com
+domain:bytedance.com
+domain:yhgfb-cn-static.com
 domain:gstatic.com
 domain:googleapis.com
 domain:i.pki.goog
