@@ -24,10 +24,10 @@ domain:larksuite.com
 domain:zijieapi.com
 domain:doubao.com
 domain:ibytedapm.com
-domain:bytedance.com
 domain:yhgfb-cn-static.com
 domain:byteimg.com
 domain:bytetcc.com
+domain:bytedance.com
 domain:gstatic.com
 domain:googleapis.com
 domain:i.pki.goog
