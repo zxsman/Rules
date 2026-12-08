@@ -14,6 +14,8 @@ DOMAIN-SUFFIX,ibytedapm.com
 DOMAIN-SUFFIX,zijieapi.com
 DOMAIN-SUFFIX,bytedance.com
 DOMAIN-SUFFIX,yhgfb-cn-static.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytetcc.com
 #Google
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleapis.com
