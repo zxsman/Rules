@@ -8,6 +8,12 @@ DOMAIN-SUFFIX,duolingo.cn
 DOMAIN-SUFFIX,apps.apple.com
 DOMAIN-SUFFIX,itunes.apple.com
 DOMAIN-SUFFIX,push.apple.com
+#豆包
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,ibytedapm.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,yhgfb-cn-static.com
 #Google
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleapis.com
