@@ -95,6 +95,7 @@ domain:pitaya-clientai.com
 domain:byteoversea.com
 domain:ibytedtos.com
 domain:sora.com
+domain:doki8.net
 domain:snmovie.com
 domain:ypncdn.com
 domain:3dporn.com.es
