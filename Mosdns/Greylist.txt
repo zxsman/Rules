@@ -17,10 +17,10 @@ domain:ciciai.com
 domain:dola.com
 domain:byteintlapi.com
 domain:ibyteimg.com
-domain:byteoversea.com
 domain:bytedapm.com
 domain:ttwstatic.com
 domain:larksuite.com
+domain:byteoversea.com
 domain:zijieapi.com
 domain:doubao.com
 domain:ibytedapm.com
