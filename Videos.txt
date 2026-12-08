@@ -127,6 +127,7 @@ DOMAIN-SUFFIX,ibytedtos.com
 #Sora
 DOMAIN-SUFFIX,sora.com
 #雜
+DOMAIN-SUFFIX,doki8.net
 DOMAIN-SUFFIX,snmovie.com
 DOMAIN-SUFFIX,ypncdn.com
 DOMAIN-SUFFIX,3dporn.com.es
