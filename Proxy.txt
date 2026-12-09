@@ -7,7 +7,6 @@ DOMAIN-SUFFIX,duolingo.cn
 #Apple
 DOMAIN-SUFFIX,apps.apple.com
 DOMAIN-SUFFIX,itunes.apple.com
-DOMAIN-SUFFIX,push.apple.com
 #Dola
 DOMAIN-SUFFIX,ciciai.com
 DOMAIN-SUFFIX,dola.com
