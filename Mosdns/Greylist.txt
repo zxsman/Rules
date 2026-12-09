@@ -12,7 +12,6 @@ domain:anime1.pw
 domain:duolingo.cn
 domain:apps.apple.com
 domain:itunes.apple.com
-domain:push.apple.com
 domain:ciciai.com
 domain:dola.com
 domain:byteintlapi.com
