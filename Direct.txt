@@ -41,6 +41,10 @@ DOMAIN,api.day.app
 DOMAIN-SUFFIX,ipapi.co
 #得物
 DOMAIN-SUFFIX,dewu.com
+DOMAIN-SUFFIX,dewucdn.com
+#毒
+DOMAIN-SUFFIX,poizon.com
+DOMAIN-SUFFIX,poizonapp.com
 #Unsplash
 DOMAIN,images.unsplash.com
 DOMAIN,api.unsplash.com
