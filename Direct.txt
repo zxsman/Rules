@@ -62,8 +62,9 @@ DOMAIN-SUFFIX,natchecker.com
 ##DOMAIN-KEYWORD,vip.
 ##DOMAIN-KEYWORD,hn.
 ##DOMAIN-KEYWORD,hd.
+DOMAIN-KEYWORD,lzcdn
 DOMAIN-SUFFIX,lzcdn27.com
-##DOMAIN-SUFFIX,v.lzcdn31.com
+##DOMAIN-SUFFIX,lzcdn31.com
 ##DOMAIN-SUFFIX,v.lz15uu.com
 ##DOMAIN-SUFFIX,v.gsuus.com
 ##DOMAIN-SUFFIX,vv.jisuzyv.com
