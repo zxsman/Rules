@@ -18,7 +18,7 @@ DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-SUFFIX,larksuite.com
 DOMAIN-SUFFIX,yhgfb-static.com
-DOMAIN,mon-va.byteoversea.com
+#DOMAIN,mon-va.byteoversea.com
 
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,zijieapi.com
