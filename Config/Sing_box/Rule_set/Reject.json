@@ -5,6 +5,7 @@
       "domain": [
         "android.bugly.qq.com",
         "h.trace.qq.com",
+        "mon-va.byteoversea.com",
         "www.googletagservices.com",
         "www-googletagmanager.l.google.com",
         "www-google-analytics.l.google.com",
@@ -413,6 +414,7 @@
         "sooyooj.com",
         "awaliwa.com",
         "appsflyersdk.com",
+        "app-ads-services.com",
         "app-analytics-services.com",
         "app-measurement.com",
         "branch.io",
