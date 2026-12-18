@@ -22,6 +22,7 @@ domain:bytedapm.com
 domain:ttwstatic.com
 domain:larksuite.com
 domain:yhgfb-static.com
+full:mon-va.byteoversea.com
 domain:byteoversea.com
 domain:zijieapi.com
 domain:doubao.com
