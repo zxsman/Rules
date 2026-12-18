@@ -15,6 +15,9 @@ DOMAIN-SUFFIX,yyyrkjgs.com
 DOMAIN-SUFFIX,sooyooj.com
 DOMAIN-SUFFIX,awaliwa.com
 
+#Byte
+DOMAIN,mon-va.byteoversea.com
+
 DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,app-analytics-services.com
