@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,ibyteimg.com
 DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-SUFFIX,larksuite.com
+DOMAIN-SUFFIX,larksuitecdn.com
 DOMAIN-SUFFIX,yhgfb-static.com
 #DOMAIN,mon-va.byteoversea.com
 
