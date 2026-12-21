@@ -78,6 +78,7 @@ DOMAIN-KEYWORD,lzcdn
 
 #AGE動漫
 DOMAIN-SUFFIX,v16m-default.akamaized.net
+DOMAIN-SUFFIX,v16.muscdn.com
 
 #Anime1
 DOMAIN-SUFFIX,pwvideo.lolicdn.net
