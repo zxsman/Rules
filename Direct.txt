@@ -82,6 +82,7 @@ DOMAIN-SUFFIX,v16.muscdn.com
 DOMAIN-SUFFIX,setup.ffzy-ting.com
 DOMAIN-SUFFIX,v.fengbao14.com
 DOMAIN-SUFFIX,v11.wujintsbf.com
+DOMAIN-SUFFIX,v16s.hypstarcdn.com
 
 #Anime1
 DOMAIN-SUFFIX,pwvideo.lolicdn.net
