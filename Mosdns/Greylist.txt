@@ -21,6 +21,7 @@ domain:ibyteimg.com
 domain:bytedapm.com
 domain:ttwstatic.com
 domain:larksuite.com
+domain:larksuitecdn.com
 domain:yhgfb-static.com
 domain:byteoversea.com
 domain:zijieapi.com
